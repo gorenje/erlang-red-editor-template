@@ -93,7 +93,7 @@
                     "v": 4,
                     "tabs": [],
                     "primary": {
-                        "width": 300,
+                        "width": 733,
                         "top": {
                             "tabs": [
                                 "info",
@@ -110,9 +110,9 @@
                                 "sidebar-auto-layout",
                                 "erlconfig"
                             ],
-                            "height": 1152,
+                            "height": 785.833,
                             "hidden": false,
-                            "active": "config"
+                            "active": "info"
                         },
                         "bottom": {
                             "tabs": [
@@ -129,7 +129,7 @@
                                 "explorer",
                                 "FlowHubDiff"
                             ],
-                            "height": 1183,
+                            "height": 832.833,
                             "hidden": false,
                             "active": "FlowHubDiff"
                         },

@@ -585,7 +585,7 @@
     },
     "@gregoriusrippenstein/erlang-red-unittest": {
         "name": "@gregoriusrippenstein/erlang-red-unittest",
-        "version": "0.21.10",
+        "version": "0.21.11-rc1",
         "local": true,
         "user": true,
         "nodes": {
@@ -655,7 +655,8 @@
                 "module": "@gregoriusrippenstein/erlang-red-unittest",
                 "file": "/data/node_modules/@gregoriusrippenstein/erlang-red-unittest/nodes/ut-config.js"
             }
-        }
+        },
+        "pending_version": "0.21.12-rc2"
     },
     "@gregoriusrippenstein/node-red-contrib-flow2uml": {
         "name": "@gregoriusrippenstein/node-red-contrib-flow2uml",
@@ -722,7 +723,7 @@
     },
     "@gregoriusrippenstein/node-red-contrib-flowhub": {
         "name": "@gregoriusrippenstein/node-red-contrib-flowhub",
-        "version": "2.0.800",
+        "version": "1.3.3-rc2",
         "local": true,
         "user": true,
         "nodes": {
@@ -748,8 +749,7 @@
                 "module": "@gregoriusrippenstein/node-red-contrib-flowhub",
                 "file": "/data/node_modules/@gregoriusrippenstein/node-red-contrib-flowhub/nodes/flowhubcfg.js"
             }
-        },
-        "pending_version": "1.3.1"
+        }
     },
     "@gregoriusrippenstein/node-red-contrib-introspection": {
         "name": "@gregoriusrippenstein/node-red-contrib-introspection",
@@ -990,6 +990,25 @@
                 "user": false,
                 "module": "@bartbutenaers/node-red-autolayout-sidebar",
                 "file": "/data/node_modules/@bartbutenaers/node-red-autolayout-sidebar/auto_layout_config.js"
+            }
+        }
+    },
+    "node-red-node-base64": {
+        "name": "node-red-node-base64",
+        "version": "1.0.0",
+        "local": true,
+        "user": true,
+        "nodes": {
+            "base64": {
+                "name": "base64",
+                "types": [
+                    "base64"
+                ],
+                "enabled": true,
+                "local": true,
+                "user": false,
+                "module": "node-red-node-base64",
+                "file": "/data/node_modules/node-red-node-base64/70-base64.js"
             }
         }
     }
