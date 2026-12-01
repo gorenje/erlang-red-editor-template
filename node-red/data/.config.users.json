@@ -80,6 +80,26 @@
                 "presenter-mode:presenter-mode-next": {
                     "scope": "*",
                     "key": "alt-p n"
+                },
+                "flowhub:compare-current-workspace": {
+                    "scope": "*",
+                    "key": "alt-c c"
+                },
+                "flowhub:flowhub-pull-from-store": {
+                    "scope": "*",
+                    "key": "alt-f e"
+                },
+                "flowhub:flowhub-compare-current-workspace": {
+                    "scope": "*",
+                    "key": "alt-f d"
+                },
+                "core:enable-selected-nodes": {
+                    "scope": "*",
+                    "key": "alt-f c"
+                },
+                "flowhub:flowhub-push-current-workspace": {
+                    "scope": "*",
+                    "key": "alt-f c"
                 }
             },
             "dialog": {
@@ -110,7 +130,7 @@
                                 "sidebar-auto-layout",
                                 "erlconfig"
                             ],
-                            "height": 785.833,
+                            "height": 787.833,
                             "hidden": false,
                             "active": "info"
                         },
@@ -129,7 +149,7 @@
                                 "explorer",
                                 "FlowHubDiff"
                             ],
-                            "height": 832.833,
+                            "height": 834.833,
                             "hidden": false,
                             "active": "FlowHubDiff"
                         },
