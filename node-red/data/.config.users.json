@@ -59,11 +59,11 @@
                 },
                 "presenter-mode:align-link-to-source": {
                     "scope": "red-ui-workspace",
-                    "key": "alt-a s"
+                    "key": "alt-a d"
                 },
                 "presenter-mode:align-link-to-destination": {
                     "scope": "red-ui-workspace",
-                    "key": "alt-a d"
+                    "key": "alt-a s"
                 },
                 "presenter-mode:presenter-mode-toggle": {
                     "scope": "*",
@@ -87,19 +87,15 @@
                 },
                 "flowhub:flowhub-pull-from-store": {
                     "scope": "*",
-                    "key": "alt-f e"
+                    "key": "alt-f r"
                 },
                 "flowhub:flowhub-compare-current-workspace": {
                     "scope": "*",
-                    "key": "alt-f d"
-                },
-                "core:enable-selected-nodes": {
-                    "scope": "*",
-                    "key": "alt-f c"
+                    "key": "alt-f alt-d"
                 },
                 "flowhub:flowhub-push-current-workspace": {
                     "scope": "*",
-                    "key": "alt-f c"
+                    "key": "alt-f alt-g"
                 }
             },
             "dialog": {
@@ -113,7 +109,7 @@
                     "v": 4,
                     "tabs": [],
                     "primary": {
-                        "width": 733,
+                        "width": 800,
                         "top": {
                             "tabs": [
                                 "info",
@@ -130,9 +126,9 @@
                                 "sidebar-auto-layout",
                                 "erlconfig"
                             ],
-                            "height": 787.833,
+                            "height": 815.833,
                             "hidden": false,
-                            "active": "info"
+                            "active": "IntrospectionObfuscation"
                         },
                         "bottom": {
                             "tabs": [
@@ -149,7 +145,7 @@
                                 "explorer",
                                 "FlowHubDiff"
                             ],
-                            "height": 834.833,
+                            "height": 825.833,
                             "hidden": false,
                             "active": "FlowHubDiff"
                         },
