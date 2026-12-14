@@ -96,6 +96,10 @@
                 "flowhub:flowhub-push-current-workspace": {
                     "scope": "*",
                     "key": "alt-f alt-g"
+                },
+                "core:add-flow": {
+                    "scope": "*",
+                    "key": "alt-t"
                 }
             },
             "dialog": {
@@ -109,7 +113,7 @@
                     "v": 4,
                     "tabs": [],
                     "primary": {
-                        "width": 800,
+                        "width": 587,
                         "top": {
                             "tabs": [
                                 "info",
@@ -126,9 +130,9 @@
                                 "sidebar-auto-layout",
                                 "erlconfig"
                             ],
-                            "height": 815.833,
+                            "height": 1336.33,
                             "hidden": false,
-                            "active": "IntrospectionObfuscation"
+                            "active": "config"
                         },
                         "bottom": {
                             "tabs": [
@@ -139,13 +143,13 @@
                         }
                     },
                     "secondary": {
-                        "width": 800,
+                        "width": 638,
                         "top": {
                             "tabs": [
                                 "explorer",
                                 "FlowHubDiff"
                             ],
-                            "height": 825.833,
+                            "height": 798.333,
                             "hidden": false,
                             "active": "FlowHubDiff"
                         },

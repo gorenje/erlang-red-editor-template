@@ -585,7 +585,7 @@
     },
     "@gregoriusrippenstein/erlang-red-unittest": {
         "name": "@gregoriusrippenstein/erlang-red-unittest",
-        "version": "0.21.13-rc2",
+        "version": "0.21.13-rc7",
         "local": true,
         "user": true,
         "nodes": {
@@ -655,7 +655,8 @@
                 "module": "@gregoriusrippenstein/erlang-red-unittest",
                 "file": "/data/node_modules/@gregoriusrippenstein/erlang-red-unittest/nodes/ut-config.js"
             }
-        }
+        },
+        "pending_version": "0.21.14"
     },
     "@gregoriusrippenstein/node-red-contrib-flow2uml": {
         "name": "@gregoriusrippenstein/node-red-contrib-flow2uml",
@@ -722,7 +723,7 @@
     },
     "@gregoriusrippenstein/node-red-contrib-flowhub": {
         "name": "@gregoriusrippenstein/node-red-contrib-flowhub",
-        "version": "1.3.3-rc6",
+        "version": "1.3.4",
         "local": true,
         "user": true,
         "nodes": {
@@ -752,7 +753,7 @@
     },
     "@gregoriusrippenstein/node-red-contrib-introspection": {
         "name": "@gregoriusrippenstein/node-red-contrib-introspection",
-        "version": "0.16.2-rc1",
+        "version": "0.16.2",
         "local": true,
         "user": true,
         "nodes": {
@@ -822,8 +823,7 @@
                 "module": "@gregoriusrippenstein/node-red-contrib-introspection",
                 "file": "/data/node_modules/@gregoriusrippenstein/node-red-contrib-introspection/nodes/51-install-package.js"
             }
-        },
-        "pending_version": "0.16.2"
+        }
     },
     "@gregoriusrippenstein/node-red-scratchpad": {
         "name": "@gregoriusrippenstein/node-red-scratchpad",
