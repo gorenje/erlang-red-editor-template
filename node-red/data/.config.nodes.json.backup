@@ -511,7 +511,7 @@
     },
     "@gregoriusrippenstein/erlang-red-supervisor-node": {
         "name": "@gregoriusrippenstein/erlang-red-supervisor-node",
-        "version": "0.4.5",
+        "version": "0.4.6",
         "local": true,
         "user": true,
         "nodes": {
@@ -585,7 +585,7 @@
     },
     "@gregoriusrippenstein/erlang-red-unittest": {
         "name": "@gregoriusrippenstein/erlang-red-unittest",
-        "version": "0.21.13-rc7",
+        "version": "0.21.15-rc7",
         "local": true,
         "user": true,
         "nodes": {
@@ -656,7 +656,7 @@
                 "file": "/data/node_modules/@gregoriusrippenstein/erlang-red-unittest/nodes/ut-config.js"
             }
         },
-        "pending_version": "0.21.14"
+        "pending_version": "0.21.15"
     },
     "@gregoriusrippenstein/node-red-contrib-flow2uml": {
         "name": "@gregoriusrippenstein/node-red-contrib-flow2uml",
@@ -749,7 +749,8 @@
                 "module": "@gregoriusrippenstein/node-red-contrib-flowhub",
                 "file": "/data/node_modules/@gregoriusrippenstein/node-red-contrib-flowhub/nodes/flowhubcfg.js"
             }
-        }
+        },
+        "pending_version": "1.3.5"
     },
     "@gregoriusrippenstein/node-red-contrib-introspection": {
         "name": "@gregoriusrippenstein/node-red-contrib-introspection",

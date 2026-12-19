@@ -130,9 +130,9 @@
                                 "sidebar-auto-layout",
                                 "erlconfig"
                             ],
-                            "height": 1336.33,
+                            "height": 383.333,
                             "hidden": false,
-                            "active": "config"
+                            "active": "IntrospectionMsgTrace"
                         },
                         "bottom": {
                             "tabs": [
@@ -149,7 +149,7 @@
                                 "explorer",
                                 "FlowHubDiff"
                             ],
-                            "height": 798.333,
+                            "height": 101.3333,
                             "hidden": false,
                             "active": "FlowHubDiff"
                         },
