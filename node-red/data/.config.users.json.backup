@@ -46,7 +46,7 @@
                     "key": "ctrl-e"
                 },
                 "flowhub:flowhub-push-current-flow": {
-                    "scope": "*",
+                    "scope": "red-ui-workspace",
                     "key": "ctrl-d"
                 },
                 "presenter-mode:delete-current-workspace": {
@@ -117,7 +117,7 @@
                     "v": 4,
                     "tabs": [],
                     "primary": {
-                        "width": 587,
+                        "width": 599,
                         "top": {
                             "tabs": [
                                 "info",
@@ -134,7 +134,7 @@
                                 "sidebar-auto-layout",
                                 "erlconfig"
                             ],
-                            "height": 389.333,
+                            "height": 1061.33,
                             "hidden": false,
                             "active": "IntrospectionMsgTrace"
                         },
@@ -147,13 +147,13 @@
                         }
                     },
                     "secondary": {
-                        "width": 638,
+                        "width": 722,
                         "top": {
                             "tabs": [
                                 "explorer",
                                 "FlowHubDiff"
                             ],
-                            "height": 602.333,
+                            "height": 978.333,
                             "hidden": false,
                             "active": "FlowHubDiff"
                         },

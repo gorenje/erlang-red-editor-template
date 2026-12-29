@@ -585,7 +585,7 @@
     },
     "@gregoriusrippenstein/erlang-red-unittest": {
         "name": "@gregoriusrippenstein/erlang-red-unittest",
-        "version": "0.21.16-rc8",
+        "version": "0.21.16-rc15",
         "local": true,
         "user": true,
         "nodes": {
@@ -975,7 +975,7 @@
     },
     "@bartbutenaers/node-red-autolayout-sidebar": {
         "name": "@bartbutenaers/node-red-autolayout-sidebar",
-        "version": "0.0.9",
+        "version": "0.1.0",
         "local": true,
         "user": true,
         "nodes": {
