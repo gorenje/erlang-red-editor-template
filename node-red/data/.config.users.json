@@ -134,9 +134,9 @@
                                 "sidebar-auto-layout",
                                 "erlconfig"
                             ],
-                            "height": 1061.33,
+                            "height": 1245.33,
                             "hidden": false,
-                            "active": "sidebar-auto-layout"
+                            "active": "config"
                         },
                         "bottom": {
                             "tabs": [
@@ -153,7 +153,7 @@
                                 "explorer",
                                 "FlowHubDiff"
                             ],
-                            "height": 978.333,
+                            "height": 636.333,
                             "hidden": false,
                             "active": "FlowHubDiff"
                         },
